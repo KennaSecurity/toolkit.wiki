@@ -12,7 +12,7 @@ The Kenna toolkit is a consolidated toolkit of functions for security profession
 
 A good place to start with development on the toolkit is by looking at the example task. Two methods matter: 
  - `self.metadata`: a method on the Task class, which self-describes how the task can be used, and what options it takes
- - run: the method that operates on the data it's passed.  
+ - `run`: the method that operates on the data it's passed.  
 
 One easy thing to do for new developers is to copy the tasks/example folder to a new folder and adjust the name of the folder and the task (which should always match) to something like 'hello'. This creates a new task that is automatically available in the toolkit and can be called simply by running (in the root)
 `bundle exec ruby ./toolkit.rb task=hello`
