@@ -1,2 +1,2 @@
-## Documentation Index
+## Index
 1. [Development Guide](./Development-Guide)
