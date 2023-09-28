@@ -4,9 +4,18 @@ The Kenna toolkit is a consolidated toolkit of functions for security profession
 
 # Getting the code and dependencies
 
+## Local Ruby development
+
  1) you should have a ruby setup, preferably set up with rbenv. The current Ruby version used by the connector is 2.6.
  2) in the toolkit directory, install bundler using the command `gem install bundler`
- 3) install the dependencies using bundler `bundle install` 
+ 3) install the dependencies using bundler `bundle install`
+
+## Using the container
+
+```
+docker build . -t toolkit:latest
+docker run -v $(pwd):/opt/app/toolkit --rm -it --entrypoint bash toolkit
+```
 
 # First steps 
 
