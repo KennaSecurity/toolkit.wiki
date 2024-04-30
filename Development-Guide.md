@@ -6,7 +6,7 @@ The Kenna toolkit is a consolidated toolkit of functions for security profession
 
 ## Local Ruby development
 
- 1) you should have a ruby setup, preferably set up with rbenv. The current Ruby version used by the connector is 2.6.
+ 1) you should have a ruby setup, preferably set up with rbenv. The current Ruby version used by the connector is 3.2.2.
  2) in the toolkit directory, install bundler using the command `gem install bundler`
  3) install the dependencies using bundler `bundle install`
 
@@ -121,3 +121,7 @@ Most commonly used methods in `KdiHelpers` are:
 * `create_kdi_asset_finding(asset_hash, finding_hash)` # Create kdi asset with associated finding
 * `kdi_upload(output_dir, filename, kenna_connector_id, ...)` # Upload the current batch of assets, vulns and findings to Kenna
 * `kdi_connector_kickoff(kenna_connector_id, kenna_api_host, ...)` # Instruct Kenna to process all previous pending uploads
+
+# Submitting a Pull Request
+
+Follow [instructions in the README.md](https://github.com/KennaSecurity/toolkit#pull-requests) to submit a pull request. Your PR will get reviewed faster if it has specs and all checks and specs pass!
