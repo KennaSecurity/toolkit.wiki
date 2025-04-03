@@ -124,4 +124,8 @@ Most commonly used methods in `KdiHelpers` are:
 
 # Submitting a Pull Request
 
-Follow [instructions in the README.md](https://github.com/KennaSecurity/toolkit#pull-requests) to submit a pull request. Your PR will get reviewed faster if it has specs and all checks and specs pass!
+Follow [instructions in the README.md](https://github.com/KennaSecurity/toolkit#pull-requests) to submit a pull request. Your PR will get merged faster if all checks pass! Please ensure you've covered your change sufficiently with specs.
+
+## Spec writing tips
+* Mock out all web requests using [webmock](https://github.com/bblimke/webmock)
+* Follow the spec guidelines on [betterspecs.org](https://www.betterspecs.org)
