@@ -129,3 +129,4 @@ Follow [instructions in the README.md](https://github.com/KennaSecurity/toolkit#
 ## Spec writing tips
 * Mock out all web requests using [webmock](https://github.com/bblimke/webmock)
 * Follow the spec guidelines on [betterspecs.org](https://www.betterspecs.org)
+* See [the existing specs](https://github.com/KennaSecurity/toolkit/tree/main/spec/tasks/connectors) for examples of connector specs.
